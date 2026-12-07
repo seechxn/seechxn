@@ -79,7 +79,11 @@ data class Seechxn(
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=seechxn&bg_color=111110&color=e8e8e3&line=6DB33F&point=ffffff&area=true&hide_border=true" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/seechxn/seechxn/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/seechxn/seechxn/output/snake.svg" />
+    <img width="100%" alt="contribution snake" src="https://raw.githubusercontent.com/seechxn/seechxn/output/snake-dark.svg" />
+  </picture>
 </p>
 
 ---
