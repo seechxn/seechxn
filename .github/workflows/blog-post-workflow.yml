@@ -1,0 +1,22 @@
+(in the seechxn/seechxn repo)
+name: Latest blog posts
+
+on:
+schedule:
+  - cron: "0 */6 * * *"   # 6시간마다 / every 6 hours
+workflow_dispatch:         # Actions 탭에서 수동 실행 / manual run
+
+permissions:
+contents: write
+
+jobs:
+update-readme:
+  runs-on: ubuntu-latest
+  steps:
+    - uses: actions/checkout@v4
+    - uses: gautamkrishnar/blog-post-workflow@v1
+      with:
+        feed_list: "https://seechxn.xyz/rss.xml"
+        max_post_count: 5
+        template: "- [$title]($url) <sub>· $date</sub>$newline"
+        date_format: "yyyy.mm.dd"
